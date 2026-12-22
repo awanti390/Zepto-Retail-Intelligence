@@ -1,0 +1,7 @@
+Dataset,Total_Rows,Total_Columns,Missing_Values,Duplicate_Rows,Numerical_Columns,Categorical_Columns
+Customers_Information,25000,6,0,0,0,6
+Payments_Information,5,2,0,0,0,2
+Products_Information,2200,6,0,0,2,4
+Promotions_Information,120,5,0,0,3,2
+Sales_Data,313480,16,9,0,8,8
+Stores_Information,180,6,0,0,3,3

@@ -1,0 +1,2 @@
+order_id,order_date_time,customer_id,product_id,store_id,payment_id,promotion_id,quantity,unit_price,gross_amount,discount_amount,net_amount,delivery_minutes,order_status,operation_charges,order_profit,financial_anomaly_flag,discount_percentage
+ORDUJN0W5ISIJ,2024-10-08 15:22:00,CUSTS6Y13HZVY4,PRODTG85TUQLU6,STRWFW6UY5J85,PAYCPPZXPL027,PROMO,,,,,,,,,,0,
